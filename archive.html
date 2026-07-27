@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Archive | MeaninglessDB</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <a class="back-link" href="index.html">
+            ← Return to Generator
+        </a>
+
+        <h1>Archive</h1>
+
+        <p class="subtitle">
+            Every number preserved by MeaninglessDB.
+        </p>
+
+        <div class="archive-summary">
+            <span>Archived Records</span>
+            <strong id="archiveCount">Loading...</strong>
+        </div>
+
+        <div class="archive-list" id="archiveList">
+            <p>Loading archive...</p>
+        </div>
+
+        <div class="pagination">
+            <button id="previousButton">
+                ← Previous
+            </button>
+
+            <span id="pageText">
+                Page 1
+            </span>
+
+            <button id="nextButton">
+                Next →
+            </button>
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+    <script src="archive.js"></script>
+
+</body>
+</html>

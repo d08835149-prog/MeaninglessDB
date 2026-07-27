@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeaninglessDB</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>MeaninglessDB</h1>
+
+        <p class="subtitle">
+            The world's largest archive of meaningless numbers.
+
+            Every generated number becomes
+            a permanent part of the archive.
+        </p>
+
+        <div class="card">
+            <h3>Total Numbers</h3>
+            <p id="count">0</p>
+        </div>
+
+        <button id="generateBtn">
+            🎲 Generate Number
+        </button>
+
+        <div class="card latest-card" id="latestCard">
+        <h3>Latest Generated</h3>
+
+        <p id="statusText">SYSTEM READY</p>
+
+        <div class="system-grid">
+            <div class="system-box">
+                <span>CPU</span>
+                <strong id="cpuText">0%</strong>
+            </div>
+
+            <div class="system-box">
+                <span>Memory</span>
+                <strong id="memoryText">0 KB</strong>
+            </div>
+        </div>
+
+        <div class="formula-box" id="formulaBox">
+            Awaiting meaningless computation...
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <p id="progressText">0%</p>
+
+        <div class="log-box" id="logBox">
+         <p>System idle.</p>
+        </div>
+
+    <p id="number">-</p>
+</div>
+
+        <div class="card">
+
+    <h3>Recent Numbers</h3>
+
+    <p>
+        <a class="archive-link" href="archive.html">
+            View Full Archive →
+        </a>
+    </p>
+
+    <ul id="recentList"></ul>
+
+</div>
+
+<footer class="footer">
+
+    <p class="footer-title">
+        Every generated number is preserved forever.
+    </p>
+
+    <p>
+        No editing.
+        No deletion.
+        No purpose.
+    </p>
+
+    <p>
+        Only preservation.
+    </p>
+
+    <p class="footer-small">
+        MeaninglessDB exists solely to archive numbers that
+        mean absolutely nothing.
+
+        MeaninglessDB v1.0
+
+Archive Integrity
+100%
+
+Deletion Rate
+0%
+
+Modification Rate
+0%
+    </p>
+
+</footer>
+
+
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
